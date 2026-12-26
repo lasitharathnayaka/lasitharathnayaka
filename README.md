@@ -37,3 +37,25 @@ I build scalable web applications, animation-first and 3D interactive experience
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**DevOps, Deployment & Workflow**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+### ✨ Featured Projects
+
+- **✈️ AeroHub — Airport Management & Passenger Portal:** Full-stack platform featuring a live flight board, check-in with 3D seat map, digital boarding pass, 3D terminal map, baggage tracker, and role-based staff/admin portals. *Stack: Java 21, Spring Boot 3, PostgreSQL, Redis, Docker, React, TypeScript, Tailwind CSS, Framer Motion, Three.js / React Three Fiber.*
+- **🛒 NextGenSolution — Electronics E-Commerce Platform:** Custom storefront with product variant matrices, repair service booking workflows, and an administrative inventory dashboard.
+- **🌸 Vera & Bloom & Saloon by Amaya:** Multi-role web and mobile UI workflows covering customer booking, stylist portals, and salon owner dashboards.
+- **🧴 Animation-First Perfume Store:** Motion-driven e-commerce experience pairing custom UI choreography with a modern web storefront.
+- **⚖️ PDPA Compliance Auditing System (R27-IT-136):** Research component automating internal personal data discovery across SQL databases, spreadsheets, and scanned PDFs, with retention risk flagging and RoPA generation.
